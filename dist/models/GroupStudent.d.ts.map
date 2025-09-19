@@ -1,0 +1,1 @@
+{"version":3,"file":"GroupStudent.d.ts","sourceRoot":"","sources":["../../src/models/GroupStudent.ts"],"names":[],"mappings":"AAAA,OAAO,EAAa,KAAK,EAAE,MAAM,WAAW,CAAC;AAE7C,OAAO,EAAE,gBAAgB,EAAE,MAAM,UAAU,CAAC;AAI5C,cAAM,YAAa,SAAQ,KAAK,CAAC,gBAAgB,CAAE,YAAW,gBAAgB;IACpE,UAAU,EAAE,MAAM,CAAC;IACnB,QAAQ,EAAE,MAAM,CAAC;CAC1B;AA+BD,eAAe,YAAY,CAAC"}
